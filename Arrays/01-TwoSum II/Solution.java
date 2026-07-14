@@ -22,4 +22,4 @@ class Solution {
 }
 
 
-The above is the optimal solution for the two sum
+
